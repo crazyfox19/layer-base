@@ -1,0 +1,14 @@
+[
+{"id":"r01","file":"r01.png","url":"https://styles.refero.design/style/a6771960-b826-49bc-9ee7-7f7a5e29642b","source":"refero","note":"PlanetScale: a light page set almost entirely in monospace, like a README. Charcoal on white with one orange accent; structure from hairlines and type, no shadows."},
+{"id":"r02","file":"r02.png","url":"https://styles.refero.design/style/19f92be1-65ac-4432-a82b-0aa1e685d97d","source":"refero","note":"SST: real config code is the hero image, next to a copyable npm install. Plex Mono with a grotesk, very calm."},
+{"id":"r03","file":"r03.png","url":"https://styles.refero.design/style/e5d7b80d-f473-439f-87a5-84716c448a05","source":"refero","note":"Tinybird: dark terminal look with one neon green, [bracketed] mono tags and big mono metrics."},
+{"id":"r04","file":"r04.png","url":"https://styles.refero.design/style/f71e92b0-d7a5-4203-b975-394f185218c2","source":"refero","note":"Convex: an interactive demo in the hero (code editor + live app + data table side by side) on warm cream. Closest to an 'authentic product demo'."},
+{"id":"r05","file":"r05.png","url":"https://tokens.studio","source":"lapa","note":"Tokens Studio (a direct competitor): bold condensed caps headline, playful 3D token objects. Shows how the category pitches itself, and what to stand apart from."},
+{"id":"r06","file":"r06.png","url":"https://voidzero.dev","source":"lapa","note":"VoidZero: an isometric stack of layers labelled in mono pills, on white with framed edges. A literal 'layer' metaphor that could animate."},
+{"id":"r07","file":"r07.png","url":"https://steel.dev","source":"lapa","note":"Steel: blue wireframe linework, all-caps mono nav with keyboard-shortcut keys, light hero cutting to a dark product band."},
+{"id":"r08","file":"r08.png","url":"https://5-million-devs.netlify.com/","source":"awwwards","note":"Netlify 5 Million: a playful isometric grid world with marbles rolling through. A showpiece where the motion is the story (unexpected pick)."},
+{"id":"r09","file":"r09.png","url":"https://tms-outsource.com/t/software-disasters/","source":"awwwards","note":"Museum of Software Disasters: cinematic dark 3D hall, serif display type. Far from dev-native, but a strong 'walk through it' showpiece (unexpected pick)."},
+{"id":"r10","file":"r10.png","url":"https://www.flowblock.co/","source":"awwwards","note":"Flowblock: a big grotesk headline, mono subcopy and a real editor window as the demo, on a dark dotted grid."},
+{"id":"r11","file":"r11.png","url":"https://www.thewayofcode.com/","source":"awwwards","note":"The Way of Code: line numbers running down the page's left edge, so the whole page reads like a source file (unexpected pick)."},
+{"id":"r12","file":"r12.png","url":"https://www.pinterest.com/pin/1097963584194759310/","source":"pinterest","note":"Aeye concept: dense Swiss grid, [bracketed] mono labels, pixel-block art, numbered sections (//001) and a typing cursor in the headline."}
+]

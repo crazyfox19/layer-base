@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+dist/
+.vinext/
+.cloudflare/
+.taste-skill/
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
